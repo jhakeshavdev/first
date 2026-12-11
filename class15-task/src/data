@@ -1,0 +1,24 @@
+const [productData, setproductData] = useState([])
+
+  const GetData =async()=>{
+    const response =await axios.get('https://fakestoreapi.com/products')
+    setproductData(response.data)
+    
+  }
+  useEffect(()=>{
+    GetData()
+  },[])
+  
+  
+  
+  
+  
+  <div className='flex  flex-wrap gap-2 p-1 justify-cente'>
+      {productData.map(function(elem,idx){
+        return <a className='block text-center w-27 ml-1 p-2 rounded bg-gray-400' key={idx} href="">
+          <div className='flex items-center justify-center'>
+            <img className='h-20  object-top' src={elem.image} alt="" /></div>
+          <h1 className='text-xs text-blue-500 mt-3'>{elem.title}</h1>
+        </a>
+      })}
+    </div>

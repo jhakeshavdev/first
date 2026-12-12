@@ -1,0 +1,8 @@
+fetch api  :- hum kis data ko manga sakte hai kisi url se
+
+JSON FORMAT 
+    {
+        NAME:"KESHAV"
+    }
+
+fetch kisi url par jata hai aur waha se data leke aata hai 

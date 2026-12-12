@@ -1,0 +1,17 @@
+koi bhi code js mein line by line chlega aur ye natural pattern bhi hota hai ki code line by line chale, but kabhi kabaar aise cases bhi aate 
+hai life mein jaha par aapka code wait krta hai and utni der mein gala code chal jaata hai. 
+
+sync and async
+
+    aisa code jo line by line chale wo hota hai sync code 
+    aur aisa code jo jb chalne ke liye ready ho jaaye tab chale wo hai async
+
+math.random => 0 se 1 ke bich me value deta hai 
+
+
+callback function:- Ek function ko agar aap ek aur function bhez de rhe ho parameter mein, to wo parameter wala fnc kehlata hai callback
+
+callback Hell:- callbaak ke  andar caallaback ke andar calllback
+
+promises:- aap ek promise jo ki do state me se ek state me ja sakta hai aand wo yaa to resolve hoga ya to reject  hogaa ab wp kyaa hoga ye to wakt batayegaa par hamein dono ke liye code likhna partaa hai 
+ 
